@@ -1,0 +1,7 @@
+// Default 5x5 grid (original)
+// S=Start, D=Delivery, C=Charger, #=Obstacle, .=Road, ~=Grass, ^=Mud
+S  .  .  #  .
+.  #  .  ~  .
+.  .  C  .  .
+#  .  #  .  D
+.  .  .  .  .

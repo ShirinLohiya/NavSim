@@ -1,0 +1,12 @@
+// Large 10x10 grid with multiple deliveries and terrain variety
+// S=Start, D1/D2/D3=Deliveries, C=Charger, #=Obstacle, .=Road, ~=Grass, ^=Mud
+S   .   .   #   .   ~   .   .   .   .
+.   #   .   .   ~   ~   .   #   .   .
+.   .   C   .   .   #   .   .   ^   .
+#   .   #   .   .   .   ~   .   D1  .
+.   .   .   ^   ^   .   .   .   .   .
+.   ~   .   .   #   .   .   C   .   .
+.   .   .   .   .   ^   #   .   .   D2
+.   #   .   ~   .   .   .   .   #   .
+.   .   .   .   .   #   .   ^   .   .
+.   .   ^   .   .   .   .   .   .   D3
